@@ -1,4 +1,7 @@
 # Is the Project on Track? Weekly Reporting from Jira Exports
+## How I built it
+
+I built this project with help from an AI coding assistant. I ran it, checked the results and adjusted the data and rules myself.
 
 ![Report preview](docs/preview.png)
 
