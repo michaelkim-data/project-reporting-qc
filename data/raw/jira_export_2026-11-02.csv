@@ -1,0 +1,111 @@
+Issue key,Summary,Issue Type,Status,Priority,Assignee,Team,Epic Link,Epic Name,Created,Due Date,Resolved,Story Points,Original Estimate (h),Time Spent (h)
+PRG-002,Network refresh - work item 2,Bug,In Progress,High,A. Patel,Infrastructure,NET,Network refresh,2026-10-01,2026-12-10,,2,12,4.8
+PRG-003,Network refresh - work item 3,Bug,In Progress,High,C. Walsh,Infrastructure,NET,Network refresh,2026-10-12,2026-11-29,,3,9,3.6
+PRG-004,Network refresh - work item 4,Story,In Progress,High,A. Patel,Infrastructure,NET,Network refresh,2026-10-28,2027-01-11,,8,24,9.6
+PRG-005,Network refresh - work item 5,Story,In Progress,Low,C. Walsh,Infrastructure,NET,Network refresh,2026-10-09,2026-12-23,,3,9,3.6
+PRG-006,Network refresh - work item 6,Bug,In Review,Medium,A. Patel,Infrastructure,NET,Network refresh,2026-10-04,2026-12-18,,8,24,19.2
+PRG-007,Network refresh - work item 7,Bug,To Do,Medium,A. Patel,Infrastructure,NET,Network refresh,2026-10-20,2026-12-19,,5,15,0.0
+PRG-008,Network refresh - work item 8,Story,In Progress,Medium,B. Nguyen,Infrastructure,NET,Network refresh,2026-10-28,2026-12-09,,2,12,4.8
+PRG-009,Network refresh - work item 9,Bug,In Progress,High,B. Nguyen,Infrastructure,NET,Network refresh,2026-10-26,2027-01-03,,3,18,7.2
+PRG-010,Network refresh - work item 10,Bug,In Review,Highest,A. Patel,Infrastructure,NET,Network refresh,2026-10-01,2026-12-15,,3,18,14.4
+PRG-012,Network refresh - work item 12,Task,In Progress,Highest,C. Walsh,Infrastructure,NET,Network refresh,2026-10-03,2026-11-17,,3,12,4.8
+PRG-013,Network refresh - work item 13,Story,In Review,Low,A. Patel,Infrastructure,NET,Network refresh,2026-09-30,2026-11-19,,2,6,4.8
+PRG-014,Network refresh - work item 14,Task,To Do,Medium,B. Nguyen,Infrastructure,NET,Network refresh,2026-10-29,2026-12-20,,5,15,0.0
+PRG-015,Network refresh - work item 15,Task,In Progress,Medium,A. Patel,Infrastructure,NET,Network refresh,2026-10-27,2026-12-23,,5,15,6.0
+PRG-016,Network refresh - work item 16,Bug,In Progress,High,A. Patel,Infrastructure,NET,Network refresh,2026-10-21,2026-12-03,,5,15,6.0
+PRG-017,Network refresh - work item 17,Task,In Progress,Highest,B. Nguyen,Infrastructure,NET,Network refresh,2026-10-28,2026-12-17,,2,8,3.2
+PRG-018,Network refresh - work item 18,Task,In Progress,Low,B. Nguyen,Infrastructure,NET,Network refresh,2026-10-06,2026-12-15,,5,30,12.0
+PRG-019,Network refresh - work item 19,Bug,To Do,Medium,C. Walsh,Infrastructure,NET,Network refresh,2026-10-30,2026-12-09,,2,12,0.0
+PRG-021,Network refresh - work item 21,Task,Done,Low,C. Walsh,Infrastructure,NET,Network refresh,2026-09-24,2026-11-04,2026-10-31,1,6,6.0
+PRG-022,Network refresh - work item 22,Task,Done,Low,C. Walsh,Infrastructure,NET,Network refresh,2026-09-24,2026-12-09,2026-10-24,8,24,24.0
+PRG-023,Network refresh - work item 23,Task,In Review,Medium,B. Nguyen,Infrastructure,NET,Network refresh,2026-10-15,2027-01-03,,3,9,7.2
+PRG-024,Network refresh - work item 24,Task,In Progress,High,A. Patel,Infrastructure,NET,Network refresh,2026-10-12,2026-12-26,,3,18,7.2
+PRG-025,Network refresh - work item 25,Bug,In Progress,Medium,A. Patel,Infrastructure,NET,Network refresh,2026-10-10,2026-11-23,,5,30,12.0
+PRG-026,Network refresh - work item 26,Bug,In Progress,Low,C. Walsh,Infrastructure,NET,Network refresh,2026-10-11,2026-12-11,,8,32,12.8
+PRG-027,Network refresh - work item 27,Task,In Progress,High,A. Patel,Infrastructure,NET,Network refresh,2026-10-18,2027-01-05,,1,3,1.2
+PRG-028,Network refresh - work item 28,Task,To Do,Low,B. Nguyen,Infrastructure,NET,Network refresh,2026-10-21,2026-12-12,,1,3,0.0
+PRG-030,Network refresh - work item 30,Bug,To Do,High,B. Nguyen,Infrastructure,NET,Network refresh,2026-09-30,2026-12-08,,2,12,0.0
+PRG-031,Network refresh - work item 31,Bug,To Do,Medium,B. Nguyen,Infrastructure,NET,Network refresh,2026-10-07,2026-12-25,,3,12,0.0
+PRG-032,Network refresh - work item 32,Task,In Progress,High,C. Walsh,Infrastructure,NET,Network refresh,2026-10-14,2026-12-15,,8,24,9.6
+PRG-033,Network refresh - work item 33,Bug,In Review,Low,A. Patel,Infrastructure,NET,Network refresh,2026-10-15,2026-12-29,,8,24,19.2
+PRG-034,Network refresh - work item 34,Task,To Do,High,A. Patel,Infrastructure,NET,Network refresh,2026-09-24,2026-11-02,,5,15,0.0
+PRG-036,Network refresh - work item 36,Task,In Progress,Medium,C. Walsh,Infrastructure,NET,Network refresh,2026-10-05,2026-12-11,,5,20,8.0
+PRG-039,Identity and access upgrade - work item 39,Task,To Do,Medium,E. Murphy,Security,IAM,Identity and access upgrade,2026-11-02,2026-12-16,,5,15,0.0
+PRG-040,Identity and access upgrade - work item 40,Story,To Do,High,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-12,2026-12-01,,2,6,0.0
+PRG-041,Identity and access upgrade - work item 41,Story,To Do,High,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-25,2026-11-30,,1,3,0.0
+PRG-042,Identity and access upgrade - work item 42,Bug,To Do,Medium,D. Okafor,Security,IAM,Identity and access upgrade,2026-11-01,2026-11-29,,3,18,0.0
+PRG-044,Identity and access upgrade - work item 44,Story,To Do,High,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-08,2026-11-14,,1,4,0.0
+PRG-046,Identity and access upgrade - work item 46,Task,To Do,Medium,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-04,2026-11-15,,3,12,0.0
+PRG-047,Identity and access upgrade - work item 47,Task,To Do,Highest,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-02,2026-11-07,,5,15,0.0
+PRG-048,Identity and access upgrade - work item 48,Task,In Review,High,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-02,2026-11-11,,5,30,24.0
+PRG-049,Identity and access upgrade - work item 49,Task,In Progress,Medium,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-03,2026-11-19,,5,20,8.0
+PRG-050,Identity and access upgrade - work item 50,Bug,In Progress,High,E. Murphy,Security,IAM,Identity and access upgrade,2026-09-29,2026-11-04,,2,6,2.4
+PRG-051,Identity and access upgrade - work item 51,Story,In Progress,High,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-22,2026-12-20,,2,6,2.4
+PRG-052,Identity and access upgrade - work item 52,Bug,In Progress,Medium,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-03,2026-11-18,,2,12,4.8
+PRG-054,Identity and access upgrade - work item 54,Task,To Do,High,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-14,2026-11-11,,8,24,0.0
+PRG-057,Identity and access upgrade - work item 57,Task,To Do,Medium,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-16,2026-12-11,,5,30,0.0
+PRG-059,Identity and access upgrade - work item 59,Task,In Progress,Medium,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-27,2026-12-12,,5,15,6.0
+PRG-060,Identity and access upgrade - work item 60,Task,To Do,Medium,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-01,2026-10-26,,8,32,0.0
+PRG-062,Identity and access upgrade - work item 62,Task,In Review,High,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-07,2026-12-01,,2,8,6.4
+PRG-063,Identity and access upgrade - work item 63,Task,To Do,Medium,E. Murphy,Security,IAM,Identity and access upgrade,2026-11-02,2026-12-16,,8,32,0.0
+PRG-064,Identity and access upgrade - work item 64,Story,To Do,High,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-21,2026-11-30,,8,48,0.0
+PRG-065,Identity and access upgrade - work item 65,Story,In Progress,Medium,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-02,2026-11-04,,8,32,12.8
+PRG-066,Identity and access upgrade - work item 66,Story,To Do,High,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-29,2026-12-09,,3,18,0.0
+PRG-068,Identity and access upgrade - work item 68,Task,In Progress,Low,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-13,2026-11-25,,3,18,7.2
+PRG-069,Identity and access upgrade - work item 69,Bug,In Review,High,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-02,2026-11-05,,2,6,4.8
+PRG-070,Identity and access upgrade - work item 70,Task,In Progress,Medium,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-11,2026-11-24,,5,30,12.0
+PRG-071,Identity and access upgrade - work item 71,Bug,To Do,High,E. Murphy,Security,IAM,Identity and access upgrade,2026-11-01,2026-12-21,,3,9,0.0
+PRG-072,Identity and access upgrade - work item 72,Task,To Do,Medium,D. Okafor,Security,IAM,Identity and access upgrade,2026-10-19,2026-11-29,,2,6,0.0
+PRG-073,Identity and access upgrade - work item 73,Bug,To Do,High,E. Murphy,Security,IAM,Identity and access upgrade,2026-10-13,2026-11-18,,2,8,0.0
+PRG-074,Reporting data platform - work item 74,Story,To Do,Medium,H. Kaur,Data,DATA,Reporting data platform,2026-10-12,2026-11-05,,1,4,0.0
+PRG-077,Reporting data platform - work item 77,Task,To Do,High,F. Chen,Data,DATA,Reporting data platform,2026-10-18,2026-11-01,,5,20,0.0
+PRG-078,Reporting data platform - work item 78,Task,In Review,High,H. Kaur,Data,DATA,Reporting data platform,2026-10-02,2026-11-11,,3,18,14.4
+PRG-079,Reporting data platform - work item 79,Story,To Do,Medium,F. Chen,Data,DATA,Reporting data platform,2026-10-30,2026-11-15,,1,3,0.0
+PRG-080,Reporting data platform - work item 80,Task,To Do,High,G. Rossi,Data,DATA,Reporting data platform,2026-10-18,2026-11-22,,8,24,0.0
+PRG-081,Reporting data platform - work item 81,Task,In Review,High,F. Chen,Data,DATA,Reporting data platform,2026-10-16,2026-10-30,,2,12,9.6
+PRG-083,Reporting data platform - work item 83,Task,In Progress,Highest,F. Chen,Data,DATA,Reporting data platform,2026-10-04,2026-10-14,,1,3,1.2
+PRG-085,Reporting data platform - work item 85,Task,Done,Medium,F. Chen,Data,DATA,Reporting data platform,2026-10-06,2026-10-23,2026-10-30,5,30,30.0
+PRG-087,Reporting data platform - work item 87,Bug,In Progress,Medium,H. Kaur,Data,DATA,Reporting data platform,2026-10-15,2026-11-05,,1,4,1.6
+PRG-088,Reporting data platform - work item 88,Story,To Do,High,F. Chen,Data,DATA,Reporting data platform,2026-10-16,2026-11-20,,5,30,0.0
+PRG-090,Reporting data platform - work item 90,Story,To Do,High,F. Chen,Data,DATA,Reporting data platform,2026-10-09,2026-10-29,,2,6,0.0
+PRG-091,Reporting data platform - work item 91,Task,In Progress,Medium,H. Kaur,Data,DATA,Reporting data platform,2026-10-28,2026-11-28,,5,30,12.0
+PRG-092,Reporting data platform - work item 92,Story,In Review,High,G. Rossi,Data,DATA,Reporting data platform,2026-09-30,2026-10-11,,2,8,6.4
+PRG-093,Reporting data platform - work item 93,Bug,To Do,Low,F. Chen,Data,DATA,Reporting data platform,2026-11-02,2026-11-25,,2,8,0.0
+PRG-094,Reporting data platform - work item 94,Task,In Review,Highest,G. Rossi,Data,DATA,Reporting data platform,2026-10-13,2026-11-10,,5,30,24.0
+PRG-095,Reporting data platform - work item 95,Task,In Progress,Low,H. Kaur,Data,DATA,Reporting data platform,2026-10-28,2026-11-10,,2,12,4.8
+PRG-096,Reporting data platform - work item 96,Task,In Progress,Low,F. Chen,Data,DATA,Reporting data platform,2026-09-30,2026-11-07,,3,9,3.6
+PRG-098,Reporting data platform - work item 98,Task,In Progress,Medium,G. Rossi,Data,DATA,Reporting data platform,2026-10-03,2026-10-22,,3,9,3.6
+PRG-099,Reporting data platform - work item 99,Task,To Do,High,H. Kaur,Data,DATA,Reporting data platform,2026-09-24,2026-10-16,,5,30,0.0
+PRG-100,Reporting data platform - work item 100,Task,To Do,High,H. Kaur,Data,DATA,Reporting data platform,2026-10-13,2026-11-08,,2,12,0.0
+PRG-102,Reporting data platform - work item 102,Bug,To Do,Medium,H. Kaur,Data,DATA,Reporting data platform,2026-10-29,2026-11-25,,5,30,0.0
+PRG-103,Reporting data platform - work item 103,Story,To Do,Medium,F. Chen,Data,DATA,Reporting data platform,2026-10-11,2026-11-10,,5,30,0.0
+PRG-104,Reporting data platform - work item 104,Task,In Progress,Low,F. Chen,Data,DATA,Reporting data platform,2026-10-06,2026-10-16,,3,12,4.8
+PRG-105,Reporting data platform - work item 105,Task,In Progress,Low,H. Kaur,Data,DATA,Reporting data platform,2026-10-01,2026-11-06,,8,48,19.2
+PRG-107,Reporting data platform - work item 107,Story,To Do,Highest,F. Chen,Data,DATA,Reporting data platform,2026-10-21,2026-11-30,,8,48,0.0
+PRG-110,Reporting data platform - work item 110,Story,To Do,Medium,H. Kaur,Data,DATA,Reporting data platform,2026-10-27,2026-11-26,,3,9,0.0
+PRG-111,Reporting data platform - work item 111,Task,To Do,Low,F. Chen,Data,DATA,Reporting data platform,2026-11-01,2026-12-07,,2,8,0.0
+PRG-113,Staff training rollout - work item 113,Task,In Progress,Medium,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-28,2026-12-30,,1,4,1.6
+PRG-114,Staff training rollout - work item 114,Task,To Do,Medium,I. Brown,Service Desk,TRN,Staff training rollout,2026-11-01,2026-12-15,,3,18,0.0
+PRG-115,Staff training rollout - work item 115,Story,In Review,High,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-03,2026-11-20,,1,4,3.2
+PRG-116,Staff training rollout - work item 116,Task,In Progress,Medium,J. Silva,Service Desk,TRN,Staff training rollout,2026-09-29,2026-11-10,,2,12,4.8
+PRG-117,Staff training rollout - work item 117,Task,In Review,Medium,I. Brown,Service Desk,TRN,Staff training rollout,2026-10-09,2026-11-29,,5,30,24.0
+PRG-119,Staff training rollout - work item 119,Task,In Review,Medium,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-16,2026-11-28,,1,3,2.4
+PRG-121,Staff training rollout - work item 121,Task,To Do,High,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-08,2026-12-04,,2,6,0.0
+PRG-124,Staff training rollout - work item 124,Task,In Progress,Medium,I. Brown,Service Desk,TRN,Staff training rollout,2026-09-24,2026-11-07,,3,12,4.8
+PRG-125,Staff training rollout - work item 125,Story,In Review,Medium,I. Brown,Service Desk,TRN,Staff training rollout,2026-09-30,2026-12-14,,8,32,25.6
+PRG-126,Staff training rollout - work item 126,Task,In Progress,Medium,I. Brown,Service Desk,TRN,Staff training rollout,2026-10-11,2026-12-23,,3,18,7.2
+PRG-127,Staff training rollout - work item 127,Task,In Progress,High,J. Silva,Service Desk,TRN,Staff training rollout,2026-09-26,2026-11-14,,2,12,4.8
+PRG-128,Staff training rollout - work item 128,Bug,In Review,High,J. Silva,Service Desk,TRN,Staff training rollout,2026-09-27,2026-12-16,,1,4,3.2
+PRG-130,Staff training rollout - work item 130,Bug,Done,High,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-01,2026-11-30,2026-10-18,2,6,6.0
+PRG-131,Staff training rollout - work item 131,Task,In Progress,Highest,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-13,2026-12-12,,2,6,2.4
+PRG-132,Staff training rollout - work item 132,Story,In Progress,High,J. Silva,Service Desk,TRN,Staff training rollout,2026-09-26,2026-11-08,,3,9,3.6
+PRG-133,Staff training rollout - work item 133,Task,In Review,Medium,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-10,2026-12-12,,1,6,4.8
+PRG-134,Staff training rollout - work item 134,Story,To Do,Medium,I. Brown,Service Desk,TRN,Staff training rollout,2026-10-25,2026-12-29,,3,9,0.0
+PRG-135,Staff training rollout - work item 135,Task,In Progress,Medium,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-25,2027-01-03,,8,48,19.2
+PRG-136,Staff training rollout - work item 136,Story,To Do,Highest,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-01,2026-12-14,,5,30,0.0
+PRG-137,Staff training rollout - work item 137,Bug,In Review,Medium,I. Brown,Service Desk,TRN,Staff training rollout,2026-09-25,2026-12-15,,8,24,19.2
+PRG-138,Staff training rollout - work item 138,Story,To Do,High,I. Brown,Service Desk,TRN,Staff training rollout,2026-10-05,2026-11-23,,5,30,0.0
+PRG-139,Staff training rollout - work item 139,Task,In Progress,Medium,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-03,2026-12-02,,2,6,2.4
+PRG-140,Staff training rollout - work item 140,Task,To Do,Low,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-15,2027-01-07,,5,20,0.0
+PRG-141,Staff training rollout - work item 141,Bug,In Progress,Medium,J. Silva,Service Desk,TRN,Staff training rollout,2026-10-24,2026-12-21,,1,3,1.2
+PRG-142,Staff training rollout - work item 142,Task,In Review,Medium,J. Silva,Service Desk,TRN,Staff training rollout,2026-09-24,2026-11-18,,2,6,4.8

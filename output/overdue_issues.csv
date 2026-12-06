@@ -1,0 +1,40 @@
+issue_key,summary,epic_link,team,assignee,priority,status,due_date,days_overdue
+PRG-092,Reporting data platform - work item 92,DATA,Data,G. Rossi,High,In Review,2026-10-11,50
+PRG-083,Reporting data platform - work item 83,DATA,Data,F. Chen,Highest,In Progress,2026-10-14,47
+PRG-099,Reporting data platform - work item 99,DATA,Data,H. Kaur,High,To Do,2026-10-16,45
+PRG-104,Reporting data platform - work item 104,DATA,Data,F. Chen,Low,In Review,2026-10-16,45
+PRG-098,Reporting data platform - work item 98,DATA,Data,G. Rossi,Medium,In Review,2026-10-22,39
+PRG-090,Reporting data platform - work item 90,DATA,Data,F. Chen,High,In Progress,2026-10-29,32
+PRG-081,Reporting data platform - work item 81,DATA,Data,F. Chen,High,In Review,2026-10-30,31
+PRG-077,Reporting data platform - work item 77,DATA,Data,F. Chen,High,In Progress,2026-11-01,29
+PRG-050,Identity and access upgrade - work item 50,IAM,Security,E. Murphy,High,In Review,2026-11-04,26
+PRG-065,Identity and access upgrade - work item 65,IAM,Security,D. Okafor,Medium,In Review,2026-11-04,26
+PRG-074,Reporting data platform - work item 74,DATA,Data,H. Kaur,Medium,In Progress,2026-11-05,25
+PRG-087,Reporting data platform - work item 87,DATA,Data,H. Kaur,Medium,In Progress,2026-11-05,25
+PRG-047,Identity and access upgrade - work item 47,IAM,Security,D. Okafor,Highest,In Review,2026-11-07,23
+PRG-096,Reporting data platform - work item 96,DATA,Data,F. Chen,Low,In Progress,2026-11-07,23
+PRG-100,Reporting data platform - work item 100,DATA,Data,H. Kaur,High,In Progress,2026-11-08,22
+PRG-132,Staff training rollout - work item 132,TRN,Service Desk,J. Silva,High,In Review,2026-11-08,22
+PRG-094,Reporting data platform - work item 94,DATA,Data,G. Rossi,Highest,In Review,2026-11-10,20
+PRG-103,Reporting data platform - work item 103,DATA,Data,F. Chen,Medium,In Review,2026-11-10,20
+PRG-116,Staff training rollout - work item 116,TRN,Service Desk,J. Silva,Medium,In Review,2026-11-10,20
+PRG-048,Identity and access upgrade - work item 48,IAM,Security,E. Murphy,High,In Review,2026-11-11,19
+PRG-054,Identity and access upgrade - work item 54,IAM,Security,D. Okafor,High,In Progress,2026-11-11,19
+PRG-044,Identity and access upgrade - work item 44,IAM,Security,D. Okafor,High,In Review,2026-11-14,16
+PRG-046,Identity and access upgrade - work item 46,IAM,Security,E. Murphy,Medium,In Progress,2026-11-15,15
+PRG-079,Reporting data platform - work item 79,DATA,Data,F. Chen,Medium,In Progress,2026-11-15,15
+PRG-012,Network refresh - work item 12,NET,Infrastructure,C. Walsh,Highest,In Review,2026-11-17,13
+PRG-052,Identity and access upgrade - work item 52,IAM,Security,,Medium,In Progress,2026-11-18,12
+PRG-073,Identity and access upgrade - work item 73,IAM,Security,E. Murphy,High,In Review,2026-11-18,12
+PRG-142,Staff training rollout - work item 142,TRN,Service Desk,J. Silva,Medium,In Review,2026-11-18,12
+PRG-049,Identity and access upgrade - work item 49,IAM,Security,D. Okafor,Medium,In Review,2026-11-19,11
+PRG-088,Reporting data platform - work item 88,DATA,Data,F. Chen,High,To Do,2026-11-20,10
+PRG-115,Staff training rollout - work item 115,TRN,Service Desk,J. Silva,High,In Review,2026-11-20,10
+PRG-080,Reporting data platform - work item 80,DATA,Data,G. Rossi,High,In Progress,2026-11-22,8
+PRG-025,Network refresh - work item 25,NET,Infrastructure,A. Patel,Medium,In Review,2026-11-23,7
+PRG-093,Reporting data platform - work item 93,DATA,Data,F. Chen,Low,In Progress,2026-11-25,5
+PRG-102,Reporting data platform - work item 102,DATA,Data,H. Kaur,Medium,In Progress,2026-11-25,5
+PRG-075,Reporting data platform - work item 75,DATA,Data,F. Chen,Medium,To Do,2026-11-26,4
+PRG-110,Reporting data platform - work item 110,DATA,Data,H. Kaur,Medium,In Review,2026-11-26,4
+PRG-042,Identity and access upgrade - work item 42,IAM,Security,D. Okafor,Medium,In Review,2026-11-29,1
+PRG-072,Identity and access upgrade - work item 72,IAM,Security,D. Okafor,Medium,In Review,2026-11-29,1

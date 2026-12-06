@@ -1,0 +1,12 @@
+issue_key,check,severity,detail
+PRG-006,Duplicate issue key,High,Row appears more than once in export
+PRG-002,Missing due date,Medium,Status Done
+PRG-041,Missing due date,Medium,Status Done
+PRG-105,Missing due date,Medium,Status In Review
+PRG-141,Missing due date,Medium,Status Done
+PRG-052,No assignee,Medium,Status In Progress
+PRG-122,No assignee,Medium,Status In Review
+PRG-123,No assignee,Medium,Status In Review
+PRG-034,Resolved before created,High,"Created 2026-09-24, resolved 2026-09-21"
+PRG-006,Done without resolved date,Medium,Resolved date is empty
+PRG-083,Negative time spent,High,-6.0 h

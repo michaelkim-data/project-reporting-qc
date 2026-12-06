@@ -1,0 +1,5 @@
+epic_link,epic_name,total_issues,done_issues,open_issues,overdue_issues,pct_complete_points,rag_status
+DATA,Reporting data platform,39,4,35,21,10.5,Red
+IAM,Identity and access upgrade,35,10,25,12,28.0,Red
+NET,Network refresh,37,17,20,2,46.2,Green
+TRN,Staff training rollout,30,14,16,4,46.3,Amber
